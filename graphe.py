@@ -1,4 +1,4 @@
-from data import unites_enseignement, etudiants
+from donnees import unites_enseignement, etudiants
 
 inscrits_par_ue = {ue["code"]: set() for ue in unites_enseignement}
 
